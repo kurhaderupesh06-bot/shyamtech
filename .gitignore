@@ -1,0 +1,4 @@
+node_modules/
+shyamtechs.db
+.env
+.DS_Store
